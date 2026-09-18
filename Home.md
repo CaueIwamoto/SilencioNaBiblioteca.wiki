@@ -1,6 +1,12 @@
-Documentação 10 pgs
+Documentação 10 pgs:
 
-[SilencioNaBiblioteca](https://github.com/user-attachments/files/32399902/SilencioNaBiblioteca_docCompleta.docx)
+ - [SilencioNaBiblioteca](https://github.com/user-attachments/files/32399902/SilencioNaBiblioteca_docCompleta.docx)
+
+Documentação 1 pg:
+
+ - [Jogo - Silêncio na Biblioteca.docx](https://github.com/user-attachments/files/32399974/Jogo.-.Silencio.na.Biblioteca.docx)
+
+ - [Jogo - Silêncio na Biblioteca.pdf](https://github.com/user-attachments/files/32399975/Jogo.-.Silencio.na.Biblioteca.docx.pdf)
 
 ---
 
